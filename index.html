@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>台州·机械设计 / 数控 岗位清单（可点击链接版）</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--ink:#1d2530;--sub:#6b7785;--line:#e4e8ee;--brand:#1c4f8a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 "PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+  header{background:linear-gradient(120deg,#123a66,#1c4f8a 55%,#2a6aa8);color:#fff;padding:30px 26px 24px}
+  header h1{margin:0 0 6px;font-size:22px}
+  header .sub{opacity:.86;font-size:13px}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 16px 56px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}
+  h2{font-size:16px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--brand)}
+  table{border-collapse:collapse;width:100%}
+  th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top;font-size:13px}
+  th{background:#f2f5f9;color:#42505f;font-size:12px;position:sticky;top:0;z-index:1}
+  tr:last-child td{border-bottom:none}
+  .idx{color:var(--sub);width:38px}
+  .jt{font-weight:600}
+  .date,.addr,.muted{color:var(--sub);font-size:12px}
+  .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+  .lv{font-weight:600}
+  .chip{display:inline-block;margin:2px 4px 2px 0;padding:1px 7px;background:#f5f0e6;border:1px solid #e8ddc7;color:#7a5a1f;border-radius:5px;font-size:11px}
+  .chip-v{background:#fdf3e3;border-color:#f2dcb0;color:#8a5b0f}
+  .chip-dp{background:#fdf5e8;border-color:#efdcb9;color:#8a5b0f}
+  .chip-check{background:#fff4f2;border-color:#e4a49a;color:#a3352a;font-weight:600}
+  .cat{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11px;white-space:nowrap}
+  .cat-design{background:#eaf2fb;border:1px solid #bcd4ee;color:#1c4f8a}
+  .cat-cnc{background:#eef7ee;border:1px solid #bcdcbc;color:#2f7d5d}
+  .row-pending td:first-child{box-shadow:inset 3px 0 0 #c0392b}
+  .pend{border:1px solid #e4a49a;background:#fffaf9}
+  .lk{color:var(--brand);text-decoration:none;border-bottom:1px dashed #a9c1de}
+  .lk:hover{background:#eaf2fb}
+  .links{white-space:nowrap}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .toolbar input{flex:1;min-width:200px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-size:13px}
+  .btn{padding:7px 12px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-size:13px;color:#38495c}
+  .btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .scroll{max-height:74vh;overflow:auto}
+  .foot{color:var(--sub);font-size:12px;text-align:center;padding:16px 0 0}
+  @media(max-width:820px){.links{white-space:normal}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>台州 · 机械设计 / 数控 岗位清单（可点击链接版）</h1>
+    <div class="sub">生成时间 2026-12-17 12:57 ｜ 共 108 个去重岗位（机械设计 54 · 数控 54 · 劳务派遣/人力主体 10） ｜ 数据来自台州招聘网、58同城台州站、台州人才网、浙江人力资源大市场（含智联同步岗位）</div>
+  </div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>一、岗位清单（点岗位右侧「原帖」直接打开）</h2>
+    <div class="toolbar">
+      <input id="q" placeholder="搜索岗位 / 公司 / 类别 / 地区…" />
+      <button class="btn" id="sortDate" title="点击切换：发布时间倒序 / 正序">按发布时间排序</button>
+      <button class="btn on" data-cat="all">全部类别</button>
+      <button class="btn" data-cat="机械设计">机械设计 54</button>
+      <button class="btn" data-cat="数控">数控 54</button>
+      <button class="btn on" data-lv="all">全部 108</button>
+      <button class="btn" data-lv="pending">需人工核对 5</button>
+      <button class="btn" data-lv="P0">P0 确认有问题 0</button>
+      <button class="btn" data-lv="P1">P1 中介套简历 32</button>
+      <button class="btn" data-lv="P2">P2 挂岗提示 13</button>
+      <button class="btn" data-lv="none">未见异常 63</button>
+    </div>
+    <div class="scroll">
+      <table id="tbl">
+        <thead><tr><th>#</th><th>岗位</th><th>类别</th><th>公司</th><th>薪资</th><th>工作地址</th><th>可疑标记</th><th>原始详情链接</th></tr></thead>
+        <tbody><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-15" data-text="机械工程师湖北搭夥人力资源有限公司台州市台州路桥区黄金大道1号机械设计" data-level="P1">
+      <td class="idx">1</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>湖北搭夥人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」">劳务派遣/人力</span></div></td>
+      <td class="num">1.5万-2.5万元/月<div class="addr">信用中国：行政许可 5 条（属正常经营资质，不计风险）</div></td>
+      <td>台州路桥区黄金大道1号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「湖北搭夥人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC665605680J40913159105.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-15" data-text="cnc编程浙江银亚机械科技有限公司台州市台州天台县三星科创园数控" data-level="P1">
+      <td class="idx">2</td>
+      <td><div class="jt">CNC编程</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江银亚机械科技有限公司</td>
+      <td class="num">8000-1.5万元/月</td>
+      <td>台州天台县三星科创园<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 3 个岗位、覆盖 技术/其他 方向：冲压模具设计、cnc操作工、CNC编程
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1493975820J40707403307.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="row-pending" data-pending="1" data-cat="数控" data-date="2026-12-15" data-text="加工中心操作工浙江海天机械有限公司台州市台州温岭市浙江海天机械有限公司东部新区千禧路22号数控" data-level="P1">
+      <td class="idx">3</td>
+      <td><div class="jt">加工中心操作工</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江海天机械有限公司</td>
+      <td class="num">8000-1万元/月</td>
+      <td>台州温岭市浙江海天机械有限公司东部新区千禧路22号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip chip-check" title="未获取原因：工商公开库未检索到该主体（可能是简称/品牌名或未收录）
+补核建议：向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。">需人工核对</span><span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 其他/技术 方向：加工中心操作工、精加工车间主任（数控车床）、数控剃齿、加工中心工装工艺工程师
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC120773530J40798001805.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="row-pending" data-pending="1" data-cat="数控" data-date="2026-12-15" data-text="精加工车间主任（数控车床）浙江海天机械有限公司台州市台州浙江省温岭市箬横镇浦头工业区广场东路84号数控" data-level="P1">
+      <td class="idx">4</td>
+      <td><div class="jt">精加工车间主任（数控车床）</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江海天机械有限公司</td>
+      <td class="num">1.3万-1.4万元/月</td>
+      <td>台州浙江省温岭市箬横镇浦头工业区广场东路84号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip chip-check" title="未获取原因：工商公开库未检索到该主体（可能是简称/品牌名或未收录）
+补核建议：向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。">需人工核对</span><span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 其他/技术 方向：加工中心操作工、精加工车间主任（数控车床）、数控剃齿、加工中心工装工艺工程师
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC120773530J40747624105.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="row-pending" data-pending="1" data-cat="数控" data-date="2026-12-15" data-text="数控剃齿浙江海天机械有限公司台州市台州温岭市浙江海天机械有限公司数控" data-level="P1">
+      <td class="idx">5</td>
+      <td><div class="jt">数控剃齿</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江海天机械有限公司</td>
+      <td class="num">5000-7000元/月</td>
+      <td>台州温岭市浙江海天机械有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip chip-check" title="未获取原因：工商公开库未检索到该主体（可能是简称/品牌名或未收录）
+补核建议：向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。">需人工核对</span><span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 其他/技术 方向：加工中心操作工、精加工车间主任（数控车床）、数控剃齿、加工中心工装工艺工程师
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC120773530J40400093305.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="row-pending" data-pending="1" data-cat="数控" data-date="2026-12-15" data-text="加工中心工装工艺工程师浙江海天机械有限公司台州市台州温岭市浙江海天机械有限公司千禧路22号数控" data-level="P1">
+      <td class="idx">6</td>
+      <td><div class="jt">加工中心工装工艺工程师</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江海天机械有限公司</td>
+      <td class="num">1.4万-1.7万元/月</td>
+      <td>台州温岭市浙江海天机械有限公司千禧路22号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip chip-check" title="未获取原因：工商公开库未检索到该主体（可能是简称/品牌名或未收录）
+补核建议：向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。">需人工核对</span><span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 其他/技术 方向：加工中心操作工、精加工车间主任（数控车床）、数控剃齿、加工中心工装工艺工程师
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC120773530J40727352305.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-14" data-text="非标机械设计（吹瓶机）杭州仕道企业管理咨询有限公司台州市台州黄岩区澄江街道机械设计" data-level="P1">
+      <td class="idx">7</td>
+      <td><div class="jt">非标机械设计（吹瓶机）</div><div class="date">2026-12-14</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>杭州仕道企业管理咨询有限公司</td>
+      <td class="num">1.8万-2.5万元/月<div class="addr">信用中国：行政许可 1 条（属正常经营资质，不计风险）</div></td>
+      <td>台州黄岩区澄江街道<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「杭州仕道企业管理咨询有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC430515510J40936045003.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="机械设计师西诺控股集团有限公司台州市浙江省台州市黄岩区新前街道新江路369号机械设计" data-level="P1">
+      <td class="idx">8</td>
+      <td><div class="jt">机械设计师</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>西诺控股集团有限公司</td>
+      <td class="num">8000-1.5万元/月</td>
+      <td>浙江省台州市黄岩区新前街道新江路369号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计师、塑胶模具设计、数控车、cnc操机员
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC342772410J40610925504.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-06" data-text="急聘数控装配包吃住无经验可学常州捷登人力资源有限公司台州市台州路桥区浙江富杰德汽车系统股份有限公司峰江街道上陶村玉浮路579号数控" data-level="P1">
+      <td class="idx">9</td>
+      <td><div class="jt">急聘数控装配包吃住无经验可学</div><div class="date">2026-12-06</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>常州捷登人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">6000-7000元/月<div class="addr">「不会可学 / 零基础」类表述已按 P2 处理（不判收费），面试时确认培训费与押金</div></td>
+      <td>台州路桥区浙江富杰德汽车系统股份有限公司峰江街道上陶村玉浮路579号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「常州捷登人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务；职业中介活动；互联网信息服务（依法须经批准的项目，经相关部门批准后方可开展…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：原文出现「无经验可学」：…急聘数控装配包吃住无经验可学 …
+建议：面试时确认是否收取培训费、押金；要求先交钱或签培训协议就放弃">P2 出现「不会可学/零基础」类话术</span><span class="chip" title="原文证据：工商登记地址「江苏省常州市武进区湖塘镇吾悦广场1幢2405、2406、2407号」，与台州本地岗位不符（可能是外地公司代招/挂靠）
+建议：回复慢或只让等通知就不要耗">P2 登记地址不在台州</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1481302610J40807286906.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-04" data-text="塑胶模具设计西诺控股集团有限公司台州市浙江省台州市黄岩区新前街道新江路369号机械设计" data-level="P1">
+      <td class="idx">10</td>
+      <td><div class="jt">塑胶模具设计</div><div class="date">2026-12-04</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>西诺控股集团有限公司</td>
+      <td class="num">6000-1.1万元/月</td>
+      <td>浙江省台州市黄岩区新前街道新江路369号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计师、塑胶模具设计、数控车、cnc操机员
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC342772410J40527347104.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-04" data-text="数控车西诺控股集团有限公司台州市台州黄岩区西诺控股集团数控" data-level="P1">
+      <td class="idx">11</td>
+      <td><div class="jt">数控车</div><div class="date">2026-12-04</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>西诺控股集团有限公司</td>
+      <td class="num">9000-1万元/月</td>
+      <td>台州黄岩区西诺控股集团<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计师、塑胶模具设计、数控车、cnc操机员
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC342772410J41032413104.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-04" data-text="冲压模具设计浙江银亚机械科技有限公司台州市台州天台县三星科创园机械设计" data-level="P1">
+      <td class="idx">12</td>
+      <td><div class="jt">冲压模具设计</div><div class="date">2026-12-04</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江银亚机械科技有限公司</td>
+      <td class="num">1万-2万元/月</td>
+      <td>台州天台县三星科创园<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 3 个岗位、覆盖 技术/其他 方向：冲压模具设计、cnc操作工、CNC编程
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1493975820J40707074807.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-04" data-text="cnc操作工浙江银亚机械科技有限公司台州市台州天台县三星科创园数控" data-level="P1">
+      <td class="idx">13</td>
+      <td><div class="jt">cnc操作工</div><div class="date">2026-12-04</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江银亚机械科技有限公司</td>
+      <td class="num">6000-1.2万元/月</td>
+      <td>台州天台县三星科创园<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 3 个岗位、覆盖 技术/其他 方向：冲压模具设计、cnc操作工、CNC编程
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1493975820J40716444407.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-01" data-text="cnc操机员西诺控股集团有限公司台州市台州黄岩区西诺控股集团数控" data-level="P1">
+      <td class="idx">14</td>
+      <td><div class="jt">cnc操机员</div><div class="date">2026-12-01</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>西诺控股集团有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州黄岩区西诺控股集团<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计师、塑胶模具设计、数控车、cnc操机员
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC342772410J41039911804.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-11-16" data-text="巨跃招聘数控/清洗包装/检验可预支常州捷登人力资源有限公司台州市台州温岭市浙江巨跃齿轮有限公司箬横镇金塘北路10号数控" data-level="P1">
+      <td class="idx">15</td>
+      <td><div class="jt">巨跃招聘数控/清洗包装/检验可预支</div><div class="date">2026-11-16</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>常州捷登人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">6000-7000元/月</td>
+      <td>台州温岭市浙江巨跃齿轮有限公司箬横镇金塘北路10号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「常州捷登人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务；职业中介活动；互联网信息服务（依法须经批准的项目，经相关部门批准后方可开展…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：工商登记地址「江苏省常州市武进区湖塘镇吾悦广场1幢2405、2406、2407号」，与台州本地岗位不符（可能是外地公司代招/挂靠）
+建议：回复慢或只让等通知就不要耗">P2 登记地址不在台州</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1481302610J40811286706.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-04-30" data-text="机械设计浙江兴岛机械股份有限公司玉环市-坎门街道浙江省玉环市海洋经济开发区扬帆路台州兴岛公司机械设计" data-level="P1">
+      <td class="idx">16</td>
+      <td><div class="jt">机械设计</div><div class="date">2026-04-30</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江兴岛机械股份有限公司</td>
+      <td class="num">1万-1.5万元/月<div class="addr">信用中国：行政许可 7 条（属正常经营资质，不计风险）</div></td>
+      <td>浙江省玉环市海洋经济开发区扬帆路台州兴岛公司<div class="addr">玉环市-坎门街道 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计、绘图员、加工中心、模具设计
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/fad1507626.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-04-30" data-text="绘图员浙江兴岛机械股份有限公司玉环市-坎门街道浙江省玉环市海洋经济开发区扬帆路台州兴岛公司机械设计" data-level="P1">
+      <td class="idx">17</td>
+      <td><div class="jt">绘图员</div><div class="date">2026-04-30</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江兴岛机械股份有限公司</td>
+      <td class="num">5000-7000元/月<div class="addr">信用中国：行政许可 7 条（属正常经营资质，不计风险）</div></td>
+      <td>浙江省玉环市海洋经济开发区扬帆路台州兴岛公司<div class="addr">玉环市-坎门街道 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计、绘图员、加工中心、模具设计
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：JD 正文仅 25 字，无法判断真实工作内容
+建议：回复慢或只让等通知就不要耗">P2 JD 信息量过少</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/afd1453534.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-04-30" data-text="加工中心浙江兴岛机械股份有限公司玉环市-坎门街道浙江省玉环市海洋经济开发区扬帆路台州兴岛公司数控" data-level="P1">
+      <td class="idx">18</td>
+      <td><div class="jt">加工中心</div><div class="date">2026-04-30</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江兴岛机械股份有限公司</td>
+      <td class="num">8000-1.2万元/月<div class="addr">信用中国：行政许可 7 条（属正常经营资质，不计风险）</div></td>
+      <td>浙江省玉环市海洋经济开发区扬帆路台州兴岛公司<div class="addr">玉环市-坎门街道 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计、绘图员、加工中心、模具设计
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：JD 正文仅 26 字，无法判断真实工作内容
+建议：回复慢或只让等通知就不要耗">P2 JD 信息量过少</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/bea1507921.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-04-30" data-text="模具设计浙江兴岛机械股份有限公司玉环市-坎门街道浙江省玉环市海洋经济开发区扬帆路台州兴岛公司机械设计" data-level="P1">
+      <td class="idx">19</td>
+      <td><div class="jt">模具设计</div><div class="date">2026-04-30</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江兴岛机械股份有限公司</td>
+      <td class="num">1万-1.5万元/月<div class="addr">信用中国：行政许可 7 条（属正常经营资质，不计风险）</div></td>
+      <td>浙江省玉环市海洋经济开发区扬帆路台州兴岛公司<div class="addr">玉环市-坎门街道 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 4 个岗位、覆盖 技术/其他 方向：机械设计、绘图员、加工中心、模具设计
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：JD 正文仅 24 字，无法判断真实工作内容
+建议：回复慢或只让等通知就不要耗">P2 JD 信息量过少</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/cfe1386987.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-03-17" data-text="cad画图尼西卫浴（浙江）股份有限公司路桥区-蓬街镇台州市路桥区蓬街镇塘王工业区8号机械设计" data-level="P1">
+      <td class="idx">20</td>
+      <td><div class="jt">CAD画图</div><div class="date">2026-03-17</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>尼西卫浴（浙江）股份有限公司</td>
+      <td class="num">6000-8000元/月</td>
+      <td>台州市路桥区蓬街镇塘王工业区8号<div class="addr">路桥区-蓬街镇 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 3 个岗位、覆盖 技术/其他 方向：CAD画图、不锈钢金工车间数控师傅、铜地漏金工车间数控师傅
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/eed1453469.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-03-17" data-text="不锈钢金工车间数控师傅尼西卫浴（浙江）股份有限公司路桥区-蓬街镇台州市路桥区蓬街镇塘王工业区8号数控" data-level="P1">
+      <td class="idx">21</td>
+      <td><div class="jt">不锈钢金工车间数控师傅</div><div class="date">2026-03-17</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>尼西卫浴（浙江）股份有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州市路桥区蓬街镇塘王工业区8号<div class="addr">路桥区-蓬街镇 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 3 个岗位、覆盖 技术/其他 方向：CAD画图、不锈钢金工车间数控师傅、铜地漏金工车间数控师傅
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/dcb1507911.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-03-17" data-text="铜地漏金工车间数控师傅尼西卫浴（浙江）股份有限公司路桥区-蓬街镇台州市路桥区蓬街镇塘王工业区8号数控" data-level="P1">
+      <td class="idx">22</td>
+      <td><div class="jt">铜地漏金工车间数控师傅</div><div class="date">2026-03-17</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>尼西卫浴（浙江）股份有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州市路桥区蓬街镇塘王工业区8号<div class="addr">路桥区-蓬街镇 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：该公司在本清单中出现 3 个岗位、覆盖 技术/其他 方向：CAD画图、不锈钢金工车间数控师傅、铜地漏金工车间数控师傅
+建议：先在站内沟通确认是甲方本人，再给履历">P1 同一家公司跨职能铺岗</span><span class="chip" title="原文证据：JD 只讲平台/待遇，未提产品、工艺或设备：男性，待遇9000----12000元，有从事洁具行业、铜地…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 JD 无具体产品或工艺</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/eed1507912.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="沙门数控操机新手也可学10k台州市蓝鹰人力资源有限公司台州台州沙门镇滨港工业区浙江省台州市玉环市沙门镇滨港工业城银涛路201号数控" data-level="P1">
+      <td class="idx">23</td>
+      <td><div class="jt">沙门数控操机新手也可学10K</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市蓝鹰人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">8000-1万元/月<div class="addr">标题含「学徒/储备干部」：数控学徒岗位常见，未按收费陷阱判定，面试时确认是否收取培训费；「不会可学 / 零基础」类表述已按 P2 处理（不判收费），面试时确认培训费与押金</div></td>
+      <td>台州沙门镇滨港工业区浙江省台州市玉环市沙门镇滨港工业城银涛路201号<div class="addr">台州 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「台州市蓝鹰人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务(依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：原文出现「新手也可学」：…沙门数控操机新手也可学10K 台州玉环汽配厂普工数控18-53，可数控学…
+建议：面试时确认是否收取培训费、押金；要求先交钱或签培训协议就放弃">P2 出现「不会可学/零基础」类话术</span><span class="chip" title="原文证据：该公司在本清单里同时挂 5 个岗位
+建议：回复慢或只让等通知就不要耗">P2 在招岗位数远超规模</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/66621520332211x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="院桥汽配厂加工中心操作工工资9千台州市蓝鹰人力资源有限公司黄岩-东城台州黄岩黄岩区院桥134号数控" data-level="P1">
+      <td class="idx">24</td>
+      <td><div class="jt">院桥汽配厂加工中心操作工工资9千</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市蓝鹰人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">7500-9000元/月</td>
+      <td>台州黄岩黄岩区院桥134号<div class="addr">黄岩-东城 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「台州市蓝鹰人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务(依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：该公司在本清单里同时挂 5 个岗位
+建议：回复慢或只让等通知就不要耗">P2 在招岗位数远超规模</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68190761596701x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控操作工包住不会可学台州市蓝鹰人力资源有限公司黄岩-院桥镇台州黄岩合屿工业区12号数控" data-level="P1">
+      <td class="idx">25</td>
+      <td><div class="jt">数控操作工包住不会可学</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市蓝鹰人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">7000-1万元/月<div class="addr">「不会可学 / 零基础」类表述已按 P2 处理（不判收费），面试时确认培训费与押金</div></td>
+      <td>台州黄岩合屿工业区12号<div class="addr">黄岩-院桥镇 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「台州市蓝鹰人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务(依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：原文出现「不会可学」：…数控操作工包住不会可学 【岗位职责】·负责数控车床操作，加工汽车零部件。…
+建议：面试时确认是否收取培训费、押金；要求先交钱或签培训协议就放弃">P2 出现「不会可学/零基础」类话术</span><span class="chip" title="原文证据：该公司在本清单里同时挂 5 个岗位
+建议：回复慢或只让等通知就不要耗">P2 在招岗位数远超规模</span><span class="chip" title="原文证据：JD 以「一经录用/待遇从优」等套话为主，缺少具体职责
+建议：回复慢或只让等通知就不要耗">P2 JD 模板化套话</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68542911647020x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控操作工长白班上班可带手机包吃住台州市蓝鹰人力资源有限公司台州台州温岭站站前大道-道路56号数控" data-level="P1">
+      <td class="idx">26</td>
+      <td><div class="jt">数控操作工长白班上班可带手机包吃住</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市蓝鹰人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">8000-1万元/月</td>
+      <td>台州温岭站站前大道-道路56号<div class="addr">台州 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「台州市蓝鹰人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务(依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：JD 只讲平台/待遇，未提产品、工艺或设备：公司优势：1、豪华空调宿舍，工时稳定收入高，福利好，穿普通工衣无押金有夫妻房2、包吃三餐，3荤两素…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 JD 无具体产品或工艺</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：该公司在本清单里同时挂 5 个岗位
+建议：回复慢或只让等通知就不要耗">P2 在招岗位数远超规模</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68201901540535x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="黄岩数控操作工年底结清有吃住9k台州市蓝鹰人力资源有限公司台州-黄岩台州黄岩院岙线-道路浙江省台州市黄岩区院岙线兴三星五金二厂区西90米数控" data-level="P1">
+      <td class="idx">27</td>
+      <td><div class="jt">黄岩数控操作工年底结清有吃住9K</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市蓝鹰人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">7000-1.1万元/月<div class="addr">标题含「学徒/储备干部」：数控学徒岗位常见，未按收费陷阱判定，面试时确认是否收取培训费</div></td>
+      <td>台州黄岩院岙线-道路浙江省台州市黄岩区院岙线兴三星五金二厂区西90米<div class="addr">台州-黄岩 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「台州市蓝鹰人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务(依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：该公司在本清单里同时挂 5 个岗位
+建议：回复慢或只让等通知就不要耗">P2 在招岗位数远超规模</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/66089192230062x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="路桥不锈钢数控带班师傅贝成（台州）企业管理咨询有限公司椒江-海门台州椒江永泰花园南区-16幢数控" data-level="P1">
+      <td class="idx">28</td>
+      <td><div class="jt">路桥不锈钢数控带班师傅</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>贝成（台州）企业管理咨询有限公司</td>
+      <td class="num">9000-1.3万元/月</td>
+      <td>台州椒江永泰花园南区-16幢<div class="addr">椒江-海门 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「贝成（台州）企业管理咨询有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围出现「企业管理咨询」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68234458276112x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控操作工包吃住贝成（台州）企业管理咨询有限公司椒江-海门台州椒江永泰花园南区-16幢数控" data-level="P1">
+      <td class="idx">29</td>
+      <td><div class="jt">数控操作工包吃住</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>贝成（台州）企业管理咨询有限公司</td>
+      <td class="num">7500-1.1万元/月</td>
+      <td>台州椒江永泰花园南区-16幢<div class="addr">椒江-海门 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「贝成（台州）企业管理咨询有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围出现「企业管理咨询」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/67646202039731x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控操作工10000起（计件）学徒也可以贝成（台州）企业管理咨询有限公司台州台州岙里-86号楼数控" data-level="P1">
+      <td class="idx">30</td>
+      <td><div class="jt">数控操作工10000起（计件）学徒也可以</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>贝成（台州）企业管理咨询有限公司</td>
+      <td class="num">1万-1.5万元/月<div class="addr">标题含「学徒/储备干部」：数控学徒岗位常见，未按收费陷阱判定，面试时确认是否收取培训费</div></td>
+      <td>台州岙里-86号楼<div class="addr">台州 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「贝成（台州）企业管理咨询有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围出现「企业管理咨询」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/67645788013985x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控操机包吃住小白也可以8k湖北天坤蓝鼎人力资源有限公司路桥-新桥台州路桥新桥镇1号数控" data-level="P1">
+      <td class="idx">31</td>
+      <td><div class="jt">数控操机包吃住小白也可以8K</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>湖北天坤蓝鼎人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「劳务派遣」">劳务派遣/人力</span></div></td>
+      <td class="num">7500-8500元/月<div class="addr">「不会可学 / 零基础」类表述已按 P2 处理（不判收费），面试时确认培训费与押金</div></td>
+      <td>台州路桥新桥镇1号<div class="addr">路桥-新桥 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「湖北天坤蓝鼎人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「劳务派遣」：许可项目：劳务派遣服务（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以相关部…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：JD 只讲平台/待遇，未提产品、工艺或设备：…，可学一技之长招聘岗位：数控操作工，质检食宿情况：福利吃饭，顿顿有肉，四菜一餐，豪华4人间，空调，热水器…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 JD 无具体产品或工艺</span><span class="chip" title="原文证据：工商经营范围出现「劳务派遣」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span><span class="chip" title="原文证据：原文出现「可学」：…0-10000元/月企业优势：0门槛，适合长期干，可学一技之长招聘岗位：数控操作工，质检食宿情况：福利吃…
+建议：面试时确认是否收取培训费、押金；要求先交钱或签培训协议就放弃">P2 出现「不会可学/零基础」类话术</span><span class="chip" title="原文证据：工商登记地址「湖北省咸宁市赤壁市赤马港办事处周画岭社区铜锣湾小区2号楼201.202.207.208号」，与台州本地岗位不符（可能是外地公司代招/挂靠）
+建议：回复慢或只让等通知就不要耗">P2 登记地址不在台州</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68731531816857x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="新桥数控操作工/包住计件7000加台州市君鑫人力资源有限公司台州-路桥台州路桥浙江铭匠精工有限公司路桥区新桥镇新桥路559号数控" data-level="P1">
+      <td class="idx">32</td>
+      <td><div class="jt">新桥数控操作工/包住计件7000加</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市君鑫人力资源有限公司<div><span class="chip chip-dp" title="公司名含「人力资源」；工商经营范围含「职业中介」">劳务派遣/人力</span></div></td>
+      <td class="num">7000-1万元/月</td>
+      <td>台州路桥浙江铭匠精工有限公司路桥区新桥镇新桥路559号<div class="addr">台州-路桥 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公司名「台州市君鑫人力资源有限公司」属人力资源/劳务/咨询类主体
+建议：先在站内沟通确认是甲方本人，再给履历">P1 主体名含人力/劳务/咨询</span><span class="chip" title="原文证据：工商经营范围含「职业中介」：许可项目：职业中介活动；建筑劳务分包；城市生活垃圾经营性服务；住宅室内装饰装修；劳务派遣服务（依法…
+建议：先在站内沟通确认是甲方本人，再给履历">P1 经营范围为人力资源服务</span><span class="chip" title="原文证据：工商经营范围出现「职业中介」，主体性质更接近人力资源服务而非机械制造
+建议：先在站内沟通确认是甲方本人，再给履历">P1 工商登记为人力资源/劳务主体</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/67989737892515x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-15" data-text="机械工程师永贵智能技术股份有限公司台州市台州天台县永贵电器机械设计" data-level="P2">
+      <td class="idx">33</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>永贵智能技术股份有限公司</td>
+      <td class="num">5000-7000元/月<div class="addr">信用中国：行政许可 9 条（属正常经营资质，不计风险）</div></td>
+      <td>台州天台县永贵电器<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC186875810J40676602111.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="结构工程师浙江九洲新能源股份有限公司台州市台州温岭市浙江九洲新能源科技有限公司机械设计" data-level="P2">
+      <td class="idx">34</td>
+      <td><div class="jt">结构工程师</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江九洲新能源股份有限公司</td>
+      <td class="num">8000-1.6万元/月<div class="addr">信用中国：行政许可 19 条（属正常经营资质，不计风险）</div></td>
+      <td>台州温岭市浙江九洲新能源科技有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC225900530J40694605612.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="冲压模具设计工程师（九江修水）江西省汇泰模具有限公司台州市台州黄岩区黄岩·中国模具博览城机械设计" data-level="P2">
+      <td class="idx">35</td>
+      <td><div class="jt">冲压模具设计工程师（九江修水）</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>江西省汇泰模具有限公司</td>
+      <td class="num">1万-1.5万元/月<div class="addr">信用中国：行政许可 2 条（属正常经营资质，不计风险）</div></td>
+      <td>台州黄岩区黄岩·中国模具博览城<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：岗位名称/地址出现「九江」，但登记地区为台州
+建议：回复慢或只让等通知就不要耗">P2 疑似异地岗位</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1391436610J40687079012.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-01" data-text="机械工程师台州群发智能科技股份有限公司台州市台州玉环市群发科技机械设计" data-level="P2">
+      <td class="idx">36</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-12-01</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州群发智能科技股份有限公司</td>
+      <td class="num">1.5万-2万元/月<div class="addr">信用中国：行政许可 2 条（属正常经营资质，不计风险）</div></td>
+      <td>台州玉环市群发科技<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1242328820J40975331708.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="row-pending" data-pending="1" data-cat="数控" data-date="2026-11-24" data-text="数控车床操作工尔格能源(杭州)有限公司台州市台州三门县浙江尔格科技股份有限公司数控" data-level="P2">
+      <td class="idx">37</td>
+      <td><div class="jt">数控车床操作工</div><div class="date">2026-11-24</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>尔格能源(杭州)有限公司</td>
+      <td class="num">5000-8000元/月</td>
+      <td>台州三门县浙江尔格科技股份有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip chip-check" title="未获取原因：工商公开库未检索到该主体（可能是简称/品牌名或未收录）
+补核建议：向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。">需人工核对</span><span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1524922030J40899339110.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-20" data-text="机械工程师浙江华达机械有限公司台州市浙江省台州市玉环市芦北大道210号机械设计" data-level="P2">
+      <td class="idx">38</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-11-20</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江华达机械有限公司</td>
+      <td class="num">7000-1.1万元/月<div class="addr">信用中国：行政许可 4 条（属正常经营资质，不计风险）</div></td>
+      <td>浙江省台州市玉环市芦北大道210号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC879003930J40877324811.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-10-07" data-text="制图师傅临海市神峰机械厂临海市-江南街道台州市临海市江南下浦村（临海市金属材料交易市场内）机械设计" data-level="P2">
+      <td class="idx">39</td>
+      <td><div class="jt">制图师傅</div><div class="date">2026-10-07</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>临海市神峰机械厂</td>
+      <td class="num">4000-5000元/月</td>
+      <td>台州市临海市江南下浦村（临海市金属材料交易市场内）<div class="addr">临海市-江南街道 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：JD 正文仅 17 字，无法判断真实工作内容
+建议：回复慢或只让等通知就不要耗">P2 JD 信息量过少</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/fff1238674.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-07-02" data-text="机械设计（高薪应聘）浙江富诺达智能设备有限公司椒江区椒江经济开发区经一路788号机械设计" data-level="P2">
+      <td class="idx">40</td>
+      <td><div class="jt">机械设计（高薪应聘）</div><div class="date">2026-07-02</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江富诺达智能设备有限公司</td>
+      <td class="num">6000-1.5万元/月<div class="addr">信用中国：行政许可 1 条（属正常经营资质，不计风险）</div></td>
+      <td>椒江经济开发区经一路788号<div class="addr">椒江区 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：公开检索（百度企业卡片 / 顺企网）未找到该公司（新设、小微、名称不一致都可能查不到，需人工核对营业执照）
+建议：回复慢或只让等通知就不要耗">P2 工商库未检索到主体</span></td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/aee1487813.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控车床操作工台州市集聚大昌机电设备有限公司台州-路桥台州路桥台州市集聚大昌机电设备有限公司数控" data-level="P2">
+      <td class="idx">41</td>
+      <td><div class="jt">数控车床操作工</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市集聚大昌机电设备有限公司</td>
+      <td class="num">6000-8000元/月</td>
+      <td>台州路桥台州市集聚大昌机电设备有限公司<div class="addr">台州-路桥 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：JD 正文仅 18 字，无法判断真实工作内容
+建议：回复慢或只让等通知就不要耗">P2 JD 信息量过少</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68088972088465x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控师傅（必须有经验）台州市晨豪科技有限公司三门-三角塘台州三门台州市三门县保乐路与锦南路交叉路口往西南约200米晨豪科技数控" data-level="P2">
+      <td class="idx">42</td>
+      <td><div class="jt">数控师傅（必须有经验）</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市晨豪科技有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州三门台州市三门县保乐路与锦南路交叉路口往西南约200米晨豪科技<div class="addr">三门-三角塘 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：原文出现「临时工」
+建议：回复慢或只让等通知就不要耗">P2 疑似派遣/临时用工</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/66178238718374x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="急招数控操作工数名台州市晨豪科技有限公司三门-三角塘台州三门台州市三门县保乐路与锦南路交叉路口往西南约200米晨豪科技数控" data-level="P2">
+      <td class="idx">43</td>
+      <td><div class="jt">急招数控操作工数名</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市晨豪科技有限公司</td>
+      <td class="num">7000-1万元/月</td>
+      <td>台州三门台州市三门县保乐路与锦南路交叉路口往西南约200米晨豪科技<div class="addr">三门-三角塘 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：原文出现「临时工」
+建议：回复慢或只让等通知就不要耗">P2 疑似派遣/临时用工</span></td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/66178172649756x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控加工中心编程浙江维克机械科技有限公司台州市数控" data-level="P2">
+      <td class="idx">44</td>
+      <td><div class="jt">数控加工中心编程</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江维克机械科技有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：招聘信息写「浙江维克机械科技有限公司」，工商登记为「维克智能装备（浙江）有限公司」（相似度 17%）
+建议：回复慢或只让等通知就不要耗">P2 招聘公司名与工商登记名差异大</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC486018280J40924974802.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="加工中心调试员浙江维克机械科技有限公司台州市数控" data-level="P2">
+      <td class="idx">45</td>
+      <td><div class="jt">加工中心调试员</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江维克机械科技有限公司</td>
+      <td class="num">8000-1.1万元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#c77f18">看起来不对</span> <span class="chip" title="原文证据：招聘信息写「浙江维克机械科技有限公司」，工商登记为「维克智能装备（浙江）有限公司」（相似度 17%）
+建议：回复慢或只让等通知就不要耗">P2 招聘公司名与工商登记名差异大</span></td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC486018280J41045644402.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-17" data-text="机械工程师比亚迪股份有限公司台州市仙居县台州弗迪电池有限公司机械设计" data-level="none">
+      <td class="idx">46</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-12-17</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>比亚迪股份有限公司</td>
+      <td class="num">1万-2万元/月</td>
+      <td>仙居县台州弗迪电池有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC132962990J41050916102.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-17" data-text="非标机械工程师比亚迪股份有限公司台州市台州市-仙居县-下各镇机械设计" data-level="none">
+      <td class="idx">47</td>
+      <td><div class="jt">非标机械工程师</div><div class="date">2026-12-17</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>比亚迪股份有限公司</td>
+      <td class="num">1万-2万元/月</td>
+      <td>台州市-仙居县-下各镇<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC132962990J41002379702.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-17" data-text="高级机械工程师/机械工程师比亚迪股份有限公司台州市仙居县台州弗迪电池有限公司机械设计" data-level="none">
+      <td class="idx">48</td>
+      <td><div class="jt">高级机械工程师/机械工程师</div><div class="date">2026-12-17</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>比亚迪股份有限公司</td>
+      <td class="num">1.5万-1.7万元/月</td>
+      <td>仙居县台州弗迪电池有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC132962990J40976192502.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-17" data-text="排刀师傅（调机师傅）浙江博民机电股份有限公司台州市台州玉环市浙江博民机电股份有限公司清港镇双郏墉村清华北路157号数控" data-level="none">
+      <td class="idx">49</td>
+      <td><div class="jt">排刀师傅（调机师傅）</div><div class="date">2026-12-17</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江博民机电股份有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州玉环市浙江博民机电股份有限公司清港镇双郏墉村清华北路157号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC142011160J40887656211.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-17" data-text="数控车床操作工温岭市文昌数控机床设备有限公司台州市浙江省台州市温岭市纳新路温岭市文昌数控刀架(纳新路东)数控" data-level="none">
+      <td class="idx">50</td>
+      <td><div class="jt">数控车床操作工</div><div class="date">2026-12-17</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>温岭市文昌数控机床设备有限公司</td>
+      <td class="num">7000-8000元/月</td>
+      <td>浙江省台州市温岭市纳新路温岭市文昌数控刀架(纳新路东)<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC529338720J40882958810.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-16" data-text="结构设计工程师艺坤智慧水务集团有限公司台州市浙江省台州市路桥区桐屿街道桐杨路599号机械设计" data-level="none">
+      <td class="idx">51</td>
+      <td><div class="jt">结构设计工程师</div><div class="date">2026-12-16</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>艺坤智慧水务集团有限公司</td>
+      <td class="num">8000-1.2万元/月</td>
+      <td>浙江省台州市路桥区桐屿街道桐杨路599号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1479130870J40831505510.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-16" data-text="机械设计浙江吉鑫祥叉车制造有限公司台州市路桥区浙江省台州市经济开发区滨海工业区海昌路1188号机械设计" data-level="none">
+      <td class="idx">52</td>
+      <td><div class="jt">机械设计</div><div class="date">2026-12-16</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江吉鑫祥叉车制造有限公司</td>
+      <td class="num">6000-1.2万元/月</td>
+      <td>路桥区浙江省台州市经济开发区滨海工业区海昌路1188号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC188726010J40748540506.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-16" data-text="机械研发工程师台州市邦驰机械有限公司台州市浙江省台州市椒江区聚明路98号机械设计" data-level="none">
+      <td class="idx">53</td>
+      <td><div class="jt">机械研发工程师</div><div class="date">2026-12-16</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州市邦驰机械有限公司</td>
+      <td class="num">1万-1.1万元/月</td>
+      <td>浙江省台州市椒江区聚明路98号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC241717730J40765701705.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-16" data-text="数控车工浙江大洋风机有限公司台州市台州温岭市东部新区二十六街17号晨光路东数控" data-level="none">
+      <td class="idx">54</td>
+      <td><div class="jt">数控车工</div><div class="date">2026-12-16</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江大洋风机有限公司</td>
+      <td class="num">6000-7000元/月</td>
+      <td>台州温岭市东部新区二十六街17号晨光路东<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1330415040J40391262315.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-15" data-text="注塑模具设计工程师豪达（浙江）汽车配件有限公司台州市台州市-路桥区-新桥镇s323机械设计" data-level="none">
+      <td class="idx">55</td>
+      <td><div class="jt">注塑模具设计工程师</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>豪达（浙江）汽车配件有限公司</td>
+      <td class="num">1.2万-1.8万元/月</td>
+      <td>台州市-路桥区-新桥镇S323<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC841016950J40979186308.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-15" data-text="三门核电/机械技术员浙江励璟工程服务有限公司台州市台州三门县三门核电职工之家10号机械设计" data-level="none">
+      <td class="idx">56</td>
+      <td><div class="jt">三门核电/机械技术员</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江励璟工程服务有限公司</td>
+      <td class="num">9000-1.3万元/月</td>
+      <td>台州三门县三门核电职工之家10号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1454721420J40849684401.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-15" data-text="车铣复合/数控调机师傅浙江陆林泵业有限公司台州市台州市-温岭市-东部新区金塘北路58-13号数控" data-level="none">
+      <td class="idx">57</td>
+      <td><div class="jt">车铣复合/数控调机师傅</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江陆林泵业有限公司</td>
+      <td class="num">8000-1.6万元/月</td>
+      <td>台州市-温岭市-东部新区金塘北路58-13号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1249787920J40867405911.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-15" data-text="数控操作工浙江山宝汽车部件有限公司台州市台州玉环市浙江山宝汽车部件有限公司数控" data-level="none">
+      <td class="idx">58</td>
+      <td><div class="jt">数控操作工</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江山宝汽车部件有限公司</td>
+      <td class="num">9000-1.2万元/月</td>
+      <td>台州玉环市浙江山宝汽车部件有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC497861980J40837684905.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-15" data-text="加工中心师傅浙江九桔科技股份有限公司台州市台州玉环市浙江九桔科技股份有限公司数控" data-level="none">
+      <td class="idx">59</td>
+      <td><div class="jt">加工中心师傅</div><div class="date">2026-12-15</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江九桔科技股份有限公司</td>
+      <td class="num">1万-1.2万元/月</td>
+      <td>台州玉环市浙江九桔科技股份有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1246333290J40921469513.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-14" data-text="模具工程师浙江伟星实业发展股份有限公司台州市台州浙江省临海市前江南路8号机械设计" data-level="none">
+      <td class="idx">60</td>
+      <td><div class="jt">模具工程师</div><div class="date">2026-12-14</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江伟星实业发展股份有限公司</td>
+      <td class="num">2万-4万元/月</td>
+      <td>台州浙江省临海市前江南路8号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC173330310J40889082502.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-14" data-text="非标自动化机械设计工程师浙江精鲲科技有限公司台州市台州市温岭市九龙大道1029号机械设计" data-level="none">
+      <td class="idx">61</td>
+      <td><div class="jt">非标自动化机械设计工程师</div><div class="date">2026-12-14</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江精鲲科技有限公司</td>
+      <td class="num">1.3万-2.6万元/月</td>
+      <td>台州市温岭市九龙大道1029号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1401298020J40730128902.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-14" data-text="数控巡检员台州嘉亨阀门有限公司台州市玉环市台州嘉亨阀门有限公司数控" data-level="none">
+      <td class="idx">62</td>
+      <td><div class="jt">数控巡检员</div><div class="date">2026-12-14</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州嘉亨阀门有限公司</td>
+      <td class="num">4000-6000元/月</td>
+      <td>玉环市台州嘉亨阀门有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC555332830J41011702104.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-12" data-text="新产品导入工程师（栏杆/扶手）台州拜亚进出口有限公司台州市台州椒江区海洋广场商务中心-1幢16层机械设计" data-level="none">
+      <td class="idx">63</td>
+      <td><div class="jt">新产品导入工程师（栏杆/扶手）</div><div class="date">2026-12-12</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州拜亚进出口有限公司</td>
+      <td class="num">1.5万-1.9万元/月</td>
+      <td>台州椒江区海洋广场商务中心-1幢16层<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1337194840J40901409010.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-12" data-text="空压机结构工程师浙江奥利达气动工具股份有限公司台州市台州温岭市浙江奥利达股份有限公司机械设计" data-level="none">
+      <td class="idx">64</td>
+      <td><div class="jt">空压机结构工程师</div><div class="date">2026-12-12</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江奥利达气动工具股份有限公司</td>
+      <td class="num">1万-1.5万元/月</td>
+      <td>台州温岭市浙江奥利达股份有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC169694710J40288986914.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-12" data-text="加工中心编程(模具类)花乐卫浴有限公司台州市台州玉环市花乐卫浴有限公司数控" data-level="none">
+      <td class="idx">65</td>
+      <td><div class="jt">加工中心编程(模具类)</div><div class="date">2026-12-12</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>花乐卫浴有限公司</td>
+      <td class="num">1万-1.2万元/月</td>
+      <td>台州玉环市花乐卫浴有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1470889190J40818994009.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-11" data-text="cnc/数控编程浙江佳岛缝纫机有限公司台州市台州椒江区浙江佳岛缝纫机有限公司数控" data-level="none">
+      <td class="idx">66</td>
+      <td><div class="jt">cnc/数控编程</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江佳岛缝纫机有限公司</td>
+      <td class="num">8000-1.3万元/月</td>
+      <td>台州椒江区浙江佳岛缝纫机有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC497614080J40901231214.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="cad特征识别数据实习生浙东南人工智能研究院（台州）有限公司台州市·黄岩区浙江省台州市黄岩区东城街道王西路机械设计" data-level="none">
+      <td class="idx">67</td>
+      <td><div class="jt">CAD特征识别数据实习生</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙东南人工智能研究院（台州）有限公司</td>
+      <td class="num">2200元/月</td>
+      <td>浙江省台州市黄岩区东城街道王西路<div class="addr">台州市·黄岩区 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">台州人才网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="智能设计组模塑结构设计工程师浙东南人工智能研究院（台州）有限公司台州市·黄岩区浙江省台州市黄岩区东城街道王西路机械设计" data-level="none">
+      <td class="idx">68</td>
+      <td><div class="jt">智能设计组模塑结构设计工程师</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙东南人工智能研究院（台州）有限公司</td>
+      <td class="num">1.2万-2.4万元/月</td>
+      <td>浙江省台州市黄岩区东城街道王西路<div class="addr">台州市·黄岩区 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">台州人才网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="cad特征识别数据工程师浙东南人工智能研究院（台州）有限公司台州市·黄岩区浙江省台州市黄岩区东城街道王西路机械设计" data-level="none">
+      <td class="idx">69</td>
+      <td><div class="jt">CAD特征识别数据工程师</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙东南人工智能研究院（台州）有限公司</td>
+      <td class="num">6000-1万元/月</td>
+      <td>浙江省台州市黄岩区东城街道王西路<div class="addr">台州市·黄岩区 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">台州人才网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="机械设计师艺坤智慧水务集团有限公司台州市台州路桥区智能装备产业园机械设计" data-level="none">
+      <td class="idx">70</td>
+      <td><div class="jt">机械设计师</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>艺坤智慧水务集团有限公司</td>
+      <td class="num">7000-1.4万元/月</td>
+      <td>台州路桥区智能装备产业园<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1479130870J40768048810.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="模具项目工程师滨海模塑集团有限公司台州市台州黄岩区东城街道黄椒路131-8号滨海模塑集团有限公司机械设计" data-level="none">
+      <td class="idx">71</td>
+      <td><div class="jt">模具项目工程师</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>滨海模塑集团有限公司</td>
+      <td class="num">8000-1.5万元/月</td>
+      <td>台州黄岩区东城街道黄椒路131-8号滨海模塑集团有限公司<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC188008610J40971461708.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-11" data-text="自动化工程师(j10017)浙江仙琚制药股份有限公司台州市台州仙居县现代工业集聚区丰溪西路15号机械设计" data-level="none">
+      <td class="idx">72</td>
+      <td><div class="jt">自动化工程师(J10017)</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江仙琚制药股份有限公司</td>
+      <td class="num">1.2万-1.7万元/月</td>
+      <td>台州仙居县现代工业集聚区丰溪西路15号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC130196500J41051040404.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-11" data-text="cnc操作工川能电气(台州)股份有限公司台州市浙江省台州市温岭市东部新区千禧路23街11号数控" data-level="none">
+      <td class="idx">73</td>
+      <td><div class="jt">cnc操作工</div><div class="date">2026-12-11</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>川能电气(台州)股份有限公司</td>
+      <td class="num">8000-1万元/月</td>
+      <td>浙江省台州市温岭市东部新区千禧路23街11号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1449760580J40822724216.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-10" data-text="机械结构工程师绿田机械股份有限公司台州市台州路桥区中国绿田机械股份有限公司机械设计" data-level="none">
+      <td class="idx">74</td>
+      <td><div class="jt">机械结构工程师</div><div class="date">2026-12-10</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>绿田机械股份有限公司</td>
+      <td class="num">1.2万-1.8万元/月</td>
+      <td>台州路桥区中国绿田机械股份有限公司<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC432028210J40951726612.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-10" data-text="数控编程操作工天津市天森智能设备有限公司台州市台州玉环市浙江天玉益智数控设备有限公司数控" data-level="none">
+      <td class="idx">75</td>
+      <td><div class="jt">数控编程操作工</div><div class="date">2026-12-10</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>天津市天森智能设备有限公司</td>
+      <td class="num">4000-6000元/月</td>
+      <td>台州玉环市浙江天玉益智数控设备有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC207861480J40909748905.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-09" data-text="电机结构设计工程师浙江新能机电科技有限公司台州市台州黄岩区新能科技-西门机械设计" data-level="none">
+      <td class="idx">76</td>
+      <td><div class="jt">电机结构设计工程师</div><div class="date">2026-12-09</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江新能机电科技有限公司</td>
+      <td class="num">7000-1.2万元/月</td>
+      <td>台州黄岩区新能科技-西门<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1242267030J40831517111.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-09" data-text="cnc工艺编程师浙江天成自控股份有限公司台州市台州天台县浙江天成自控股份有限公司数控" data-level="none">
+      <td class="idx">77</td>
+      <td><div class="jt">cnc工艺编程师</div><div class="date">2026-12-09</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江天成自控股份有限公司</td>
+      <td class="num">1万-1.7万元/月</td>
+      <td>台州天台县浙江天成自控股份有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC450524010J40953312012.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-08" data-text="机械研发工程师浙江三凯机电有限公司台州市浙江三凯机电有限公司浙江省台州市温岭市东部新区十二街3号机械设计" data-level="none">
+      <td class="idx">78</td>
+      <td><div class="jt">机械研发工程师</div><div class="date">2026-12-08</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江三凯机电有限公司</td>
+      <td class="num">1.4万-2.8万元/月</td>
+      <td>浙江三凯机电有限公司浙江省台州市温岭市东部新区十二街3号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC222656980J40355057116.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-12-08" data-text="卧加加工中心调试温岭市文昌数控机床设备有限公司台州市台州市-温岭市-锦阳路555号数控" data-level="none">
+      <td class="idx">79</td>
+      <td><div class="jt">卧加加工中心调试</div><div class="date">2026-12-08</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>温岭市文昌数控机床设备有限公司</td>
+      <td class="num">1万-1.2万元/月</td>
+      <td>台州市-温岭市-锦阳路555号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC529338720J40840234610.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-06" data-text="机械设计组长迈得医疗工业设备股份有限公司台州市台州玉环市迈得医疗工业设备股份有限公司聚宝路5号机械设计" data-level="none">
+      <td class="idx">80</td>
+      <td><div class="jt">机械设计组长</div><div class="date">2026-12-06</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>迈得医疗工业设备股份有限公司</td>
+      <td class="num">8800元/月</td>
+      <td>台州玉环市迈得医疗工业设备股份有限公司聚宝路5号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC546871520J40629831307.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-04" data-text="阀门资深产品开发工程师浙江伟星新型建材股份有限公司台州市台州临海市伟星新材(前江南路店)机械设计" data-level="none">
+      <td class="idx">81</td>
+      <td><div class="jt">阀门资深产品开发工程师</div><div class="date">2026-12-04</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江伟星新型建材股份有限公司</td>
+      <td class="num">2万-3.5万元/月</td>
+      <td>台州临海市伟星新材(前江南路店)<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC190544810J40855493316.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-03" data-text="机械结构工程师台州市致声制造有限责任公司台州市台州黄岩区黄椒路机械设计" data-level="none">
+      <td class="idx">82</td>
+      <td><div class="jt">机械结构工程师</div><div class="date">2026-12-03</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州市致声制造有限责任公司</td>
+      <td class="num">1.1万-2万元/月</td>
+      <td>台州黄岩区黄椒路<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1437453820J40903229713.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-12-02" data-text="机械工程师新界泵业（浙江）有限公司台州市台州温岭市新界泵业(浙江)有限公司未来工厂机械设计" data-level="none">
+      <td class="idx">83</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-12-02</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>新界泵业（浙江）有限公司</td>
+      <td class="num">1.5万-2.5万元/月</td>
+      <td>台州温岭市新界泵业(浙江)有限公司未来工厂<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC688874530J40761564710.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-11-28" data-text="数控技术员浙江苏强格液压股份有限公司台州市玉环市台州市玉环县大麦屿经济开发区数控" data-level="none">
+      <td class="idx">84</td>
+      <td><div class="jt">数控技术员</div><div class="date">2026-11-28</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江苏强格液压股份有限公司</td>
+      <td class="num">8000-1.3万元/月</td>
+      <td>玉环市台州市玉环县大麦屿经济开发区<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC384324127J00408162303.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-27" data-text="产品设计台州市星煜车辆部件有限公司台州市台州黄岩区南工路16号机械设计" data-level="none">
+      <td class="idx">85</td>
+      <td><div class="jt">产品设计</div><div class="date">2026-11-27</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州市星煜车辆部件有限公司</td>
+      <td class="num">6000-1万元/月</td>
+      <td>台州黄岩区南工路16号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC635930330J40742704010.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-11-27" data-text="加工中心操作工浙江高宇液压机电有限公司台州市台州浙江省临海市大洋街道柘溪路358号数控" data-level="none">
+      <td class="idx">86</td>
+      <td><div class="jt">加工中心操作工</div><div class="date">2026-11-27</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江高宇液压机电有限公司</td>
+      <td class="num">8000-1万元/月</td>
+      <td>台州浙江省临海市大洋街道柘溪路358号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC587732730J40322410004.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-26" data-text="自动化机械设计工程师浙江玉龙车业有限公司台州市台州温岭市浙江玉龙车业有限公司11号机械设计" data-level="none">
+      <td class="idx">87</td>
+      <td><div class="jt">自动化机械设计工程师</div><div class="date">2026-11-26</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江玉龙车业有限公司</td>
+      <td class="num">1万-2万元/月</td>
+      <td>台州温岭市浙江玉龙车业有限公司11号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC203913810J40858341709.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-24" data-text="机械制图员台州市全顺电驱动科技有限公司台州市路桥区台州市全顺电驱动科技有限公司机械设计" data-level="none">
+      <td class="idx">88</td>
+      <td><div class="jt">机械制图员</div><div class="date">2026-11-24</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州市全顺电驱动科技有限公司</td>
+      <td class="num">6000-1万元/月</td>
+      <td>路桥区台州市全顺电驱动科技有限公司<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC635790780J40566253214.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-11-24" data-text="加工中心部长仙居东方液压机械有限公司台州市台州市-仙居县-下华村仙居县数控" data-level="none">
+      <td class="idx">89</td>
+      <td><div class="jt">加工中心部长</div><div class="date">2026-11-24</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>仙居东方液压机械有限公司</td>
+      <td class="num">1.6万-2.2万元/月</td>
+      <td>台州市-仙居县-下华村仙居县<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC225132730J40952639012.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-23" data-text="机械设计工程师玉环震浪超声股份有限公司台州市台州玉环市玉环县玉城街道后湾工业点机械设计" data-level="none">
+      <td class="idx">90</td>
+      <td><div class="jt">机械设计工程师</div><div class="date">2026-11-23</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>玉环震浪超声股份有限公司</td>
+      <td class="num">1.5万-3万元/月</td>
+      <td>台州玉环市玉环县玉城街道后湾工业点<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC490497830J40577438801.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-20" data-text="机械技术员浙江宏倍斯智能科技股份有限公司台州市台州玉环市浙江宏倍斯智能科技股份有限公司机械设计" data-level="none">
+      <td class="idx">91</td>
+      <td><div class="jt">机械技术员</div><div class="date">2026-11-20</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江宏倍斯智能科技股份有限公司</td>
+      <td class="num">6000-8000元/月</td>
+      <td>台州玉环市浙江宏倍斯智能科技股份有限公司<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC341252330J41047150004.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-20" data-text="机械工程师台州绿沃川农业有限公司台州市台州黄岩区飞达吸塑机械设计" data-level="none">
+      <td class="idx">92</td>
+      <td><div class="jt">机械工程师</div><div class="date">2026-11-20</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州绿沃川农业有限公司</td>
+      <td class="num">1万-1.3万元/月</td>
+      <td>台州黄岩区飞达吸塑<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC377965430J40370135413.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="2026-11-17" data-text="结构设计师台州市黄岩聚丰机车有限公司台州市浙江省台州市黄岩区黄岩智能模具小镇明辉路38号机械设计" data-level="none">
+      <td class="idx">93</td>
+      <td><div class="jt">结构设计师</div><div class="date">2026-11-17</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>台州市黄岩聚丰机车有限公司</td>
+      <td class="num">5000-6000元/月</td>
+      <td>浙江省台州市黄岩区黄岩智能模具小镇明辉路38号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC627499720J40752189911.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-11-17" data-text="数控车床调试工温岭市明华齿轮有限公司台州市台州温岭市明华齿轮有限公司(工业大道)数控" data-level="none">
+      <td class="idx">94</td>
+      <td><div class="jt">数控车床调试工</div><div class="date">2026-11-17</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>温岭市明华齿轮有限公司</td>
+      <td class="num">8000-1.1万元/月</td>
+      <td>台州温岭市明华齿轮有限公司(工业大道)<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC348518580J40811552506.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-11-17" data-text="cnc编程调机员山东三星集团有限公司台州市台州路桥区蓬街镇十塘路5号数控" data-level="none">
+      <td class="idx">95</td>
+      <td><div class="jt">cnc编程调机员</div><div class="date">2026-11-17</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>山东三星集团有限公司</td>
+      <td class="num">7000-1万元/月</td>
+      <td>台州路桥区蓬街镇十塘路5号<div class="addr">台州市 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC147477960J40905276205.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-09-28" data-text="加工中心组长浙江迈兴机械股份有限公司台州市台州玉环市浙江迈兴机械股份有限公司(总厂)数控" data-level="none">
+      <td class="idx">96</td>
+      <td><div class="jt">加工中心组长</div><div class="date">2026-09-28</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江迈兴机械股份有限公司</td>
+      <td class="num">1万-1.5万元/月</td>
+      <td>台州玉环市浙江迈兴机械股份有限公司(总厂)<div class="addr">台州市 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC399724030J40931616512.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="2026-04-29" data-text="加工中心师傅台州市三野缝纫机有限公司椒江区-三甲街道浙江省台州市椒江区三甲街道石柱南工业区18号数控" data-level="none">
+      <td class="idx">97</td>
+      <td><div class="jt">加工中心师傅</div><div class="date">2026-04-29</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市三野缝纫机有限公司</td>
+      <td class="num">9000-1.4万元/月</td>
+      <td>浙江省台州市椒江区三甲街道石柱南工业区18号<div class="addr">椒江区-三甲街道 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.tzzp.com/job/adb1507901.html" target="_blank" rel="noreferrer">台州招聘网</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="缝纫机厂加工中心操作工6...浙江佳岛缝纫机有限公司台州-椒江台州椒江浙江佳岛缝纫机有限公司993号数控" data-level="none">
+      <td class="idx">98</td>
+      <td><div class="jt">缝纫机厂加工中心操作工6...</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江佳岛缝纫机有限公司</td>
+      <td class="num">6000-1.1万元/月</td>
+      <td>台州椒江浙江佳岛缝纫机有限公司993号<div class="addr">台州-椒江 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68707211895487x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="" data-text="压缩机厂机械设计制图饭补房补五险浙江隆腾压缩机有限公司台州台州浙江隆腾压缩机有限公司a22幢一层机械设计" data-level="none">
+      <td class="idx">99</td>
+      <td><div class="jt">压缩机厂机械设计制图饭补房补五险</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江隆腾压缩机有限公司</td>
+      <td class="num">5000-9000元/月</td>
+      <td>台州浙江隆腾压缩机有限公司A22幢一层<div class="addr">台州 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68278965370809x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="油封模具加工师傅，浙江数创模具技术有限公司台州-天台台州天台浙江数创模具技术有限公司南兴路38号数控" data-level="none">
+      <td class="idx">100</td>
+      <td><div class="jt">油封模具加工师傅，</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>浙江数创模具技术有限公司</td>
+      <td class="num">8000-1.1万元/月</td>
+      <td>台州天台浙江数创模具技术有限公司南兴路38号<div class="addr">台州-天台 · 街道/园区级</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68310195347350x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="加工中心操作工20名五险包吃住台州市汇源模具有限公司台州-黄岩台州黄岩汇源模具数控" data-level="none">
+      <td class="idx">101</td>
+      <td><div class="jt">加工中心操作工20名五险包吃住</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市汇源模具有限公司</td>
+      <td class="num">4500-1万元/月</td>
+      <td>台州黄岩汇源模具<div class="addr">台州-黄岩 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/56401220396210x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控车床学徒工20名五险包吃住台州市汇源模具有限公司台州-黄岩台州黄岩汇源模具数控" data-level="none">
+      <td class="idx">102</td>
+      <td><div class="jt">数控车床学徒工20名五险包吃住</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州市汇源模具有限公司</td>
+      <td class="num">4500-8000元/月<div class="addr">标题含「学徒/储备干部」：数控学徒岗位常见，未按收费陷阱判定，面试时确认是否收取培训费</div></td>
+      <td>台州黄岩汇源模具<div class="addr">台州-黄岩 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/59008961680908x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="数控" data-date="" data-text="数控操作工台州奥星纳机械有限公司台州玉环奥星纳机械数控" data-level="none">
+      <td class="idx">103</td>
+      <td><div class="jt">数控操作工</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-cnc">数控</span></td>
+      <td>台州奥星纳机械有限公司</td>
+      <td class="num">8000-1.3万元/月<div class="addr">标题含「学徒/储备干部」：数控学徒岗位常见，未按收费陷阱判定，面试时确认是否收取培训费</div></td>
+      <td>玉环奥星纳机械<div class="addr">台州 · 仅到区县/公司名</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/57131147829176x.shtml" target="_blank" rel="noreferrer">58同城</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="" data-text="非标设计机械工程师主管浙江美洲豹特种设备有限公司台州市机械设计" data-level="none">
+      <td class="idx">104</td>
+      <td><div class="jt">非标设计机械工程师主管</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江美洲豹特种设备有限公司</td>
+      <td class="num">1万-2万元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1516432880J40852231116.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="" data-text="非标机械设计工程师浙江美洲豹特种设备有限公司台州市机械设计" data-level="none">
+      <td class="idx">105</td>
+      <td><div class="jt">非标机械设计工程师</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>浙江美洲豹特种设备有限公司</td>
+      <td class="num">8000-1.6万元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1516432880J40845679516.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="" data-text="结构工艺工程师航天彩虹无人机股份有限公司台州市机械设计" data-level="none">
+      <td class="idx">106</td>
+      <td><div class="jt">结构工艺工程师</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>航天彩虹无人机股份有限公司</td>
+      <td class="num">1.2万-1.8万元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC847912690J40949839308.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="" data-text="自动化工程师杰克科技股份有限公司台州市机械设计" data-level="none">
+      <td class="idx">107</td>
+      <td><div class="jt">自动化工程师</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>杰克科技股份有限公司</td>
+      <td class="num">6000-8000元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.ciiczhaopin.com/position/detail?uuid=c07a3621183a4a789fbb21d9edd4b263&amp;infoSource=810&amp;registerSource=8010" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr><tr class="" data-pending="0" data-cat="机械设计" data-date="" data-text="结构设计工程师-台州深圳麦格米特电气股份有限公司台州市机械设计" data-level="none">
+      <td class="idx">108</td>
+      <td><div class="jt">结构设计工程师-台州</div><div class="date">发布时间未提供</div></td>
+      <td><span class="cat cat-design">机械设计</span></td>
+      <td>深圳麦格米特电气股份有限公司</td>
+      <td class="num">1万-2万元/月</td>
+      <td>台州市<div class="addr">台州市 · 仅到区县/商圈</div></td>
+      <td><span class="lv" style="color:#2f7d5d">未见异常</span> </td>
+      <td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC154405010J40868090005.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">浙江人力资源大市场</a></td>
+    </tr></tbody>
+      </table>
+    </div>
+    <p class="muted" style="margin-top:10px">地址一律照录招聘页原文：标「街道/园区级」的是页面给出的路/街/园区/门牌；标「仅到区县/商圈」「仅到区县/公司名」的表示招聘方只披露到这一级，不做补全推测；「未提供」表示页面没给地址。BOSS 列表页只显示到区县/商圈，详细地址需登录后点开职位详情。</p>
+    <p class="muted">「可疑标记」按优先级分三类：<b>P0 收钱/培训贷</b>（命中即红标，建议不转账、不签培训协议、不交任何费用）、<b>P1 中介套简历</b>（先在站内沟通确认是甲方本人再给履历）、<b>P2 挂岗不收人</b>（只提示，回复慢或只让等通知就不要耗）。把鼠标停在标记上可看原文证据与建议动作。<b>可疑 ≠ 判定为假</b>，P0 有原文证据可先排除，P1/P2 需自行核实。</p>
+  </section>
+
+  <section>
+    <h2>二、需人工核对（未查到工商/信用信息）5 条</h2>
+    <p class="muted">这些岗位的公司主体在公开工商库或信用中国里<b>没有查到</b>（或核验当时数据源不可用）。<b>「查不到」不等于公司有问题，也不等于没问题</b>——在拿到营业执照全称并核对之前，请不要把它们当成已验证。它们在下面的总表里带红色「需人工核对」标签和左侧红边，也不计入「未见异常」。</p>
+    <table>
+    <thead><tr><th>公司（招聘页写法）</th><th>岗位</th><th>工作地址</th><th>未获取原因</th><th>建议怎么补</th></tr></thead>
+    <tbody><tr>
+          <td><b>浙江海天机械有限公司</b></td>
+          <td><span class="cat cat-cnc">数控</span> 加工中心操作工<div class="addr">台州市</div></td>
+          <td>台州温岭市浙江海天机械有限公司东部新区千禧路22号<div class="addr">街道/园区级</div></td>
+          <td>工商公开库未检索到该主体（可能是简称/品牌名或未收录）</td>
+          <td class="addr">向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。</td>
+        </tr><tr>
+          <td><b>浙江海天机械有限公司</b></td>
+          <td><span class="cat cat-cnc">数控</span> 精加工车间主任（数控车床）<div class="addr">台州市</div></td>
+          <td>台州浙江省温岭市箬横镇浦头工业区广场东路84号<div class="addr">街道/园区级</div></td>
+          <td>工商公开库未检索到该主体（可能是简称/品牌名或未收录）</td>
+          <td class="addr">向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。</td>
+        </tr><tr>
+          <td><b>浙江海天机械有限公司</b></td>
+          <td><span class="cat cat-cnc">数控</span> 数控剃齿<div class="addr">台州市</div></td>
+          <td>台州温岭市浙江海天机械有限公司<div class="addr">仅到区县/公司名</div></td>
+          <td>工商公开库未检索到该主体（可能是简称/品牌名或未收录）</td>
+          <td class="addr">向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。</td>
+        </tr><tr>
+          <td><b>浙江海天机械有限公司</b></td>
+          <td><span class="cat cat-cnc">数控</span> 加工中心工装工艺工程师<div class="addr">台州市</div></td>
+          <td>台州温岭市浙江海天机械有限公司千禧路22号<div class="addr">街道/园区级</div></td>
+          <td>工商公开库未检索到该主体（可能是简称/品牌名或未收录）</td>
+          <td class="addr">向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。</td>
+        </tr><tr>
+          <td><b>尔格能源(杭州)有限公司</b></td>
+          <td><span class="cat cat-cnc">数控</span> 数控车床操作工<div class="addr">台州市</div></td>
+          <td>台州三门县浙江尔格科技股份有限公司<div class="addr">仅到区县/公司名</div></td>
+          <td>工商公开库未检索到该主体（可能是简称/品牌名或未收录）</td>
+          <td class="addr">向招聘方索取营业执照上的公司全称或统一社会信用代码，再到国家企业信用信息公示系统 / 信用中国核对；核对前不要先发身份证、学历证书等材料，名称对不上就放弃。</td>
+        </tr></tbody>
+  </table>
+  </section>
+
+  <section>
+    <h2>三、各渠道「台州 · 机械设计 / 数控」搜索入口</h2>
+    <table>
+      <thead><tr><th>入口</th><th>可用性说明</th></tr></thead>
+      <tbody><tr>
+    <td><a class="lk" href="https://www.tzzp.com/job/?KeyWords=%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1" target="_blank" rel="noreferrer"><b>台州招聘网</b></a><div class="muted">机械设计（服务端直出，可直接翻页）</div></td>
+    <td class="muted">点击即出结果</td>
+  </tr><tr>
+    <td><a class="lk" href="https://www.tzzp.com/job/?KeyWords=%E6%95%B0%E6%8E%A7" target="_blank" rel="noreferrer"><b>台州招聘网 · 数控</b></a><div class="muted">数控（服务端直出，可直接翻页）</div></td>
+    <td class="muted">点击即出结果</td>
+  </tr><tr>
+    <td><a class="lk" href="https://www.liepin.com/city-taizhou/zhaopin/?key=%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1" target="_blank" rel="noreferrer"><b>猎聘 · 台州</b></a><div class="muted">台州频道 + 关键词</div></td>
+    <td class="muted">页面直出，浏览器可看</td>
+  </tr><tr>
+    <td><a class="lk" href="https://m.58.com/tz/zpjixie/" target="_blank" rel="noreferrer"><b>58同城 · 台州机械类目</b></a><div class="muted">机械/仪器仪表（手机版，可翻页）</div></td>
+    <td class="muted">服务端直出</td>
+  </tr><tr>
+    <td><a class="lk" href="https://www.zhipin.com/web/geek/jobs?query=%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1&amp;city=101210600" target="_blank" rel="noreferrer"><b>BOSS直聘 · 台州</b></a><div class="muted">台州 + 机械设计</div></td>
+    <td class="muted">链接可打开，职位列表需登录后查看</td>
+  </tr><tr>
+    <td><a class="lk" href="https://www.zhipin.com/web/geek/jobs?query=%E6%95%B0%E6%8E%A7&amp;city=101210600" target="_blank" rel="noreferrer"><b>BOSS直聘 · 台州数控</b></a><div class="muted">台州 + 数控</div></td>
+    <td class="muted">链接可打开，职位列表需登录后查看</td>
+  </tr><tr>
+    <td><a class="lk" href="https://jobs.51job.com/taizhou/" target="_blank" rel="noreferrer"><b>51job · 台州频道</b></a><div class="muted">前程无忧台州站</div></td>
+    <td class="muted">页面可打开，站内再搜机械设计 / 数控</td>
+  </tr><tr>
+    <td><a class="lk" href="https://www.zjrc.com/" target="_blank" rel="noreferrer"><b>浙江人力资源大市场</b></a><div class="muted">省平台（聚合智联等来源）</div></td>
+    <td class="muted">站内搜「机械设计」「数控」，地区选台州</td>
+  </tr><tr>
+    <td><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer"><b>台州人才网（官方）</b></a><div class="muted">台州市人才市场官方站</div></td>
+    <td class="muted">站内搜「机械设计」「数控」</td>
+  </tr><tr>
+    <td><a class="lk" href="https://tz.58.com/job/?key=%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1" target="_blank" rel="noreferrer"><b>58同城 · 台州搜索（桌面版）</b></a><div class="muted">机械设计</div></td>
+    <td class="muted">常见验证码「访问过于频繁」，需人工过验证码</td>
+  </tr><tr>
+    <td><a class="lk" href="https://taizhou.zhaopin.com/" target="_blank" rel="noreferrer"><b>智联招聘 · 台州</b></a><div class="muted">台州站</div></td>
+    <td class="muted">直连常返回 403，浏览器打开可能正常</td>
+  </tr></tbody>
+    </table>
+    <p class="muted" style="margin-top:10px">以上入口于 2026-12-17 12:57 实测：能直接出结果的标注为「直出」；需要登录或人工过验证码的已注明。带验证码时在浏览器里手动通过即可继续看。</p>
+  </section>
+
+  <p class="foot">由 taizhou-jobs 脚本生成 · 采集时间 2026-12-17 12:57 ~ 2026-12-17 12:57 · 链接可能随招聘方下架失效</p>
+</div>
+<script>
+  const rows = [...document.querySelectorAll('#tbl tbody tr')];
+  const q = document.getElementById('q');
+  const catBtns = [...document.querySelectorAll('.btn[data-cat]')];
+  const lvBtns = [...document.querySelectorAll('.btn[data-lv]')];
+  let cat = 'all';
+  let lv = 'all';
+  function apply() {
+    const kw = (q.value || '').trim().toLowerCase();
+    rows.forEach((r) => {
+      const okCat = cat === 'all' || (r.dataset.cat || '机械设计') === cat;
+      const okLv =
+        lv === 'all'
+          ? true
+          : lv === 'pending'
+            ? r.dataset.pending === '1'
+            : lv === 'none'
+              ? r.dataset.level === 'none' && r.dataset.pending !== '1'
+              : r.dataset.level === lv;
+      const okKw = !kw || r.dataset.text.includes(kw);
+      r.style.display = okCat && okLv && okKw ? '' : 'none';
+    });
+  }
+  catBtns.forEach((b) => b.addEventListener('click', () => {
+    catBtns.forEach((x) => x.classList.remove('on'));
+    b.classList.add('on');
+    cat = b.dataset.cat;
+    apply();
+  }));
+  lvBtns.forEach((b) => b.addEventListener('click', () => {
+    lvBtns.forEach((x) => x.classList.remove('on'));
+    b.classList.add('on');
+    lv = b.dataset.lv;
+    apply();
+  }));
+  q.addEventListener('input', apply);
+  const sortBtn = document.getElementById('sortDate');
+  const tbody = document.querySelector('#tbl tbody');
+  let dateDesc = true;
+  sortBtn.addEventListener('click', () => {
+    const list = [...tbody.querySelectorAll('tr')];
+    list.sort((a, b) => {
+      const da = a.dataset.date || '';
+      const db = b.dataset.date || '';
+      if (!da && !db) return 0;
+      if (!da) return 1;
+      if (!db) return -1;
+      return dateDesc ? db.localeCompare(da) : da.localeCompare(db);
+    });
+    list.forEach((r) => tbody.appendChild(r));
+    sortBtn.textContent = dateDesc ? '发布时间：倒序（点切换顺序）' : '发布时间：正序（点切换顺序）';
+    sortBtn.classList.add('on');
+    dateDesc = !dateDesc;
+    apply();
+  });
+</script>
+</body>
+</html>
