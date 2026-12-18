@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>台州岗位 · 每日增量报告</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--ink:#1d2530;--sub:#6b7785;--line:#e4e8ee;--brand:#1c4f8a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 "PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif}
+  header{background:linear-gradient(120deg,#123a66,#1c4f8a 55%,#2a6aa8);color:#fff;padding:30px 26px 24px}
+  header h1{margin:0 0 6px;font-size:22px}
+  header .sub{opacity:.86;font-size:13px}
+  .nav{margin-top:10px;font-size:13px}
+  .nav a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:1px}
+  .nav a:hover{opacity:.82}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 16px 56px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}
+  h2{font-size:16px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--brand)}
+  h3{font-size:14px;margin:18px 0 8px;color:#38495c}
+  table{border-collapse:collapse;width:100%}
+  th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top;font-size:13px}
+  th{background:#f2f5f9;color:#42505f;font-size:12px}
+  tr:last-child td{border-bottom:none}
+  .muted,.addr,.date{color:var(--sub);font-size:12px}
+  .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+  .lk{color:var(--brand);text-decoration:none;border-bottom:1px dashed #a9c1de}
+  .lk:hover{background:#eaf2fb}
+  .cards{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+  .card{flex:1 1 150px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fbfcfe}
+  .card .k{color:var(--sub);font-size:12px}
+  .card .v{font-size:24px;font-weight:700;line-height:1.25;margin-top:2px;font-variant-numeric:tabular-nums}
+  .card .v.add{color:#2f7d5d}
+  .card .v.del{color:#a3352a}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+  .btn{padding:6px 11px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-size:13px;color:#38495c}
+  .btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .cat{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11px;white-space:nowrap}
+  .cat-design{background:#eaf2fb;border:1px solid #bcd4ee;color:#1c4f8a}
+  .cat-cnc{background:#eef7ee;border:1px solid #bcdcbc;color:#2f7d5d}
+  .ok{color:#2f7d5d;font-weight:600}
+  .bad{color:#a3352a;font-weight:600}
+  .notes{margin:8px 0 0;padding-left:18px;color:#55616f;font-size:12.5px}
+  .notes li{margin:4px 0}
+  .foot{color:var(--sub);font-size:12px;text-align:center;padding:16px 0 0}
+  .report{display:none}
+  .report.on{display:block}
+  @media(max-width:820px){th,td{font-size:12px}.card{flex:1 1 120px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>台州岗位 · 每日增量报告</h1>
+    <div class="sub">最新一期 2026-12-18 ｜ 生成时间 2026/12/18 08:30:00 ｜ 今日 77 条 ｜ 新增 2、失效 13 ｜ 数据来自台州招聘网、58同城台州站、台州人才网、浙江人力资源大市场</div>
+    <div class="nav"><a href="index.html">← 返回岗位清单</a></div>
+  </div>
+</header>
+<div class="wrap">
+  <section>
+    <h2>选择日期（共 1 期，最新在前）</h2>
+    <div class="toolbar" id="dates">
+      <button class="btn on" data-date="2026-12-18">2026-12-18 · 新增 2 / 失效 13</button>
+    </div>
+    <p class="muted">每日 08:30 自动采集并比对上一份快照；「失效」＝上一份快照有、当日检索结果无，且链接二次访问确认。</p>
+  </section>
+  <div class="report on" data-date="2026-12-18">
+  <section>
+    <h2>2026-12-18 概览</h2>
+    <div class="cards">
+      <div class="card"><div class="k">今日清单岗位</div><div class="v">77</div></div>
+      <div class="card"><div class="k">新增岗位</div><div class="v add">2</div></div>
+      <div class="card"><div class="k">失效岗位</div><div class="v del">13</div><div class="k">链接已失效 0 ｜ 当日未再现 13</div></div>
+      <div class="card"><div class="k">渠道异常</div><div class="v">0</div><div class="k">重生 0</div></div>
+    </div>
+    <p class="muted">生成时间 2026/12/18 08:30:00 ｜ 对比基线 2026-12-17 ｜ 四渠道全部正常</p>
+  </section>
+  <section>
+    <h2>一、新增岗位（2）</h2>
+    <table><thead><tr><th>岗位</th><th>公司</th><th>薪资</th><th>地址</th><th>类别</th><th>发布时间</th><th>链接</th></tr></thead>
+    <tbody><tr><td>CAD机械制图</td><td>浙江海天机械有限公司</td><td class="num">5000-7000元/月</td><td>台州市</td><td><span class="cat cat-design">机械设计</span></td><td class="date">未提供</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC120773530J40246017105.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>数控车床（斜导轨）</td><td>浙江海天机械有限公司</td><td class="num">1万-1.2万元/月</td><td>台州市</td><td><span class="cat cat-cnc">数控</span></td><td class="date">未提供</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC120773530J40057877805.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>二、失效岗位（13）</h2>
+    <table><thead><tr><th>岗位</th><th>公司</th><th>地区</th><th>发布时间</th><th>判定原因</th><th>链接</th></tr></thead>
+    <tbody><tr><td>油封模具加工师傅，</td><td>浙江数创模具技术有限公司</td><td>台州-天台</td><td class="date">未提供</td><td class="muted">链接仍可打开；58 类目页只展示前 30 条，未出现不代表下架</td><td class="links"><a class="lk" href="https://m.58.com/tz/zpjixie/68310195347350x.shtml" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>CAD特征识别数据实习生</td><td>浙东南人工智能研究院（台州）有限公司</td><td>台州市·黄岩区</td><td class="date">2026-12-11</td><td class="muted">台州人才网详情页地址为加密参数，无法直接打开；以当日检索结果为准</td><td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>CAD几何算法实习生</td><td>浙东南人工智能研究院（台州）有限公司</td><td>台州市·黄岩区</td><td class="date">2026-12-11</td><td class="muted">台州人才网详情页地址为加密参数，无法直接打开；以当日检索结果为准</td><td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>AI算法工程师（CAD方向）</td><td>浙东南人工智能研究院（台州）有限公司</td><td>台州市·黄岩区</td><td class="date">2026-12-11</td><td class="muted">台州人才网详情页地址为加密参数，无法直接打开；以当日检索结果为准</td><td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>CAD特征识别数据工程师</td><td>浙东南人工智能研究院（台州）有限公司</td><td>台州市·黄岩区</td><td class="date">2026-12-11</td><td class="muted">台州人才网详情页地址为加密参数，无法直接打开；以当日检索结果为准</td><td class="links"><a class="lk" href="https://www.tzrc.cn/" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>模具工程师</td><td>浙江伟星实业发展股份有限公司</td><td>台州市</td><td class="date">2026-12-14</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC173330310J40889082502.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>机械工程师</td><td>永贵智能技术股份有限公司</td><td>台州市</td><td class="date">2026-12-15</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC186875810J40676602111.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>机械技术员</td><td>浙江宏倍斯智能科技股份有限公司</td><td>台州市</td><td class="date">2026-11-20</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC341252330J41047150004.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>结构工艺工程师</td><td>航天彩虹无人机股份有限公司</td><td>台州市</td><td class="date">未提供</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC847912690J40949839308.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>新产品导入工程师（栏杆/扶手）</td><td>台州拜亚进出口有限公司</td><td>台州市</td><td class="date">2026-12-12</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CCL1337194840J40901409010.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>结构设计师</td><td>台州市黄岩聚丰机车有限公司</td><td>台州市</td><td class="date">2026-11-17</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC627499720J40752189911.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>数控车床调试工</td><td>温岭市明华齿轮有限公司</td><td>台州市</td><td class="date">2026-11-17</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC348518580J40811552506.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr><tr><td>cnc编程调机员</td><td>山东三星集团有限公司</td><td>台州市</td><td class="date">2026-11-17</td><td class="muted">链接仍可打开，但当日检索结果中未再出现</td><td class="links"><a class="lk" href="https://www.zhaopin.com/jobdetail/CC147477960J40905276205.htm?utm_source=zhejiangrenliziyuandashichang" target="_blank" rel="noreferrer">原帖</a></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>三、渠道状态</h2>
+    <table><thead><tr><th>渠道</th><th>状态</th><th>条数</th><th>说明</th></tr></thead>
+    <tbody><tr><td>台州招聘网</td><td><span class="ok">正常</span></td><td class="num">298</td><td class="muted">—</td></tr><tr><td>58同城·台州站（手机端类目页）</td><td><span class="ok">正常</span></td><td class="num">30</td><td class="muted">—</td></tr><tr><td>台州人才网（官方）</td><td><span class="ok">正常</span></td><td class="num">28</td><td class="muted">—</td></tr><tr><td>浙江人力资源大市场</td><td><span class="ok">正常</span></td><td class="num">503</td><td class="muted">—</td></tr></tbody></table>
+    <h3>口径说明</h3><ul class="notes"><li>只跑四个能直出的渠道，不依赖登录态、浏览器窗口或人工验证码；**BOSS 直聘需要扫码登录，固定跳过**，也不参与比对。</li><li>「失效」＝上一份快照里有、今天检索结果里没有。判定后会再访问一次链接：页面提示职位不存在/已下线记为「链接已失效」，链接仍能打开记为「当日未再出现」。</li><li>某个渠道当天异常（请求失败或返回 0 条）时，该渠道的岗位**不判失效**，单列在「因渠道异常暂不判定失效」里，等渠道恢复再比。</li><li>58 同城手机端「机械/仪器仪表」类目页每次只展示前 30 条且不支持翻页，未出现不代表下架，原因列会注明。</li><li>发布时间取招聘页/接口字段（58 无该字段，显示「未提供」），**不用抓取时间冒充发布时间**。</li><li>每天 08:30（Asia/Shanghai）由本机 Windows 计划任务触发，结果落在 output/daily/。</li></ul>
+  </section>
+</div>
+  <p class="foot">由 taizhou-jobs 每日增量流程生成 · 站点 https://anon888-art.github.io/taizhou-jobs/</p>
+</div>
+<script>
+  const btns = [...document.querySelectorAll('#dates .btn')];
+  const panels = [...document.querySelectorAll('.report')];
+  btns.forEach((b) => b.addEventListener('click', () => {
+    btns.forEach((x) => x.classList.remove('on'));
+    b.classList.add('on');
+    panels.forEach((p) => p.classList.toggle('on', p.dataset.date === b.dataset.date));
+  }));
+</script>
+</body>
+</html>
